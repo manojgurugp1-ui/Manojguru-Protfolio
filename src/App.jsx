@@ -70,7 +70,7 @@ function App() {
   };
 
   return (
-    <div className="portfolio">
+    <div className={`portfolio ${isMobileMenuOpen ? 'has-mobile-menu' : ''}`}>
       {/* Navigation Bar */}
       <nav className="navbar">
         <div className="nav-container">
@@ -413,7 +413,7 @@ commendable</p>
                 </div>
                 <div className="project-buttons">
                   <button className="btn-case-study" onClick={() => window.open('https://github.com/manojgurugp1-ui/UX-Case-Study-Template', '_blank')}>Try Live Link →</button>
-                  {/* <button className="btn-prototype" onClick={() => window.open('#', '_blank')}>✦ View Demo →</button> */}
+                  <button className="btn-prototype" onClick={() => window.open('https://drive.google.com/file/d/1zy5c-AK0Z-x8hTGv5rwuFviF-53y6g5N/view?usp=sharing', '_blank')}>✦ Demo Video →</button>
                 </div>
               </div>
             </div>
